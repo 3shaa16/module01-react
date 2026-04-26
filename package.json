@@ -1,0 +1,23 @@
+{
+  "name": "module01",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "nodemon app.js",
+    "watch": "babel src --presets @babel/react --out-dir public --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.19.3",
+    "@babel/core": "^7.19.3",
+    "@babel/preset-react": "^7.18.6",
+    "nodemon": "^3.1.14"
+  }
+}
